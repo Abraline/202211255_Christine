@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+}
+
+/* ===== NAVIGATION ===== */
+
+.nav_link {
+  background-color: #0d6efd;
+  padding: 15px 0;
+}
+
+.nav_link ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+.nav_link li {
+  margin: 0 20px;
+}
+
+.nav_link a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav_link a:hover {
+  color: #ffc107;
+}
+
+/* ===== CONTENT ===== */
+
+.content {
+  text-align: center;
+  padding: 30px;
+}
+
+.content h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Images side by side */
+.content img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== CARDS SECTION ===== */
+
+.card_1,
+.card_2,
+.card_3 {
+  width: 20%;
+  background: white;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card_1 ul,
+.card_2 ul,
+.card_3 ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.card_1 li,
+.card_2 li,
+.card_3 li {
+  padding: 5px 0;
+}
+
+/* Arrange cards side by side */
+.card_1,
+.card_2,
+.card_3 {
+  display: inline-block;
+  vertical-align: top;
+}
+
+/* ===== TABLE SECTION ===== */
+
+.table {
+  padding: 40px;
+  text-align: center;
+}
+
+.table h2 {
+  margin-bottom: 20px;
+}
+
+table {
+  width: 80%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+th {
+  background-color: #0d6efd;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
